@@ -1,0 +1,34 @@
+=======================================================
+  G09 — Game Balance Report
+  Cities: Skylines Style
+  Generated : 2026-05-14 13:26
+=======================================================
+
+Dataset   : data/telemetry_cities.csv
+Sessions  : 500
+Metric    : final_population
+Threshold : p < 0.05
+
+--- Mean final_population per strategy ---
+  Green_City             50383.917
+  Industry_Heavy         48789.37
+  Public_Transport       71040.811
+  Residential_Sprawl     51782.553
+  Tourism_Focus          49311.31
+
+--- Statistical Test Results ---
+  Green_City             stat=  0.675  p=0.4998  [OK]
+  Industry_Heavy         stat= -0.532  p=0.5948  [OK]
+  Public_Transport       stat= 15.486  p=0.0000  [FLAGGED]
+  Residential_Sprawl     stat=  1.638  p=0.1022  [OK]
+  Tourism_Focus          stat=  -0.14  p=0.8891  [OK]
+
+--- Summary ---
+[!] 1 balance issue(s) found:
+
+  [OVERPOWERED] Public_Transport
+    Mean final_population : 71040.811
+    p-value      : 0.0
+    Recommendation : Nerf Public_Transport — reduce effectiveness.
+
+=======================================================

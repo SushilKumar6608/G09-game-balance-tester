@@ -1,0 +1,34 @@
+=======================================================
+  G09 — Game Balance Report
+  Action Game
+  Generated : 2026-05-14 13:26
+=======================================================
+
+Dataset   : data/telemetry_action.csv
+Sessions  : 500
+Metric    : win
+Threshold : p < 0.05
+
+--- Mean win per mechanic ---
+  Bomb                   0.867
+  Bow                    0.52
+  Magic                  0.558
+  Shield                 0.574
+  Sword                  0.557
+
+--- Statistical Test Results ---
+  Bomb                   stat=  7.273  p=0.0000  [FLAGGED]
+  Bow                    stat=  0.396  p=0.6921  [OK]
+  Magic                  stat=  1.129  p=0.2591  [OK]
+  Shield                 stat=   1.54  p=0.1237  [OK]
+  Sword                  stat=  1.117  p=0.2640  [OK]
+
+--- Summary ---
+[!] 1 balance issue(s) found:
+
+  [OVERPOWERED] Bomb
+    Mean win : 0.867
+    p-value      : 0.0
+    Recommendation : Nerf Bomb — reduce effectiveness.
+
+=======================================================
